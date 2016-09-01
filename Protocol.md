@@ -71,7 +71,7 @@ Here some messages, roughly in order of how the communication goes. Note that th
 * Describes the pose/faceTargets that the agent should assume. There is location/rotation for each bone and a value for each faceTarget.
 * Again, here the **order** of the values in the ```bones``` and ```faceTargets``` is the same as in specified in the original ```AgentSpec```.
 * The arrays under ```bones``` are the 7 position/rotation values just like in the ```transform``` properties in ```AgentSpec```.
-* We could save some space by removing the 
+* We could save some space by removing the 3 position values from all bones that only need a local rotation (basically all except the root bone).
 * This same message could be used to send the agent's state to Asap if need be.
 
 -------------------------------
