@@ -6,7 +6,7 @@ Here some messages, roughly in order of how the communication goes. Note that th
 **AgentSpecRequest** (Asap => Unity)
 ```javascript
 {
-    "msgtype": "AgentSpecRequest",
+    "msgType": "AgentSpecRequest",
     "agentId": "SomeAgentID",
     "source": "scene"
 }
@@ -19,7 +19,7 @@ Here some messages, roughly in order of how the communication goes. Note that th
 **AgentSpec** (Unity => Asap)
 ```javascript
 {
-    "msgtype": "AgentSpec",
+    "msgType": "AgentSpec",
     "agentId": "SomeAgentId",
     "nBones": 99,
     "nFaceTargets": 24,
@@ -55,7 +55,7 @@ Here some messages, roughly in order of how the communication goes. Note that th
 **AgentState** (Asap => Unity, *possibly Unity => Asap for FB during Unity-driven animation?*)
 ```javascript
 {
-    "msgtype": "AgentState",
+    "msgType": "AgentState",
     "agentId": "SomeAgentID",
     "nBones": 99,
     "nFaceTargets": 24,
@@ -79,7 +79,7 @@ Here some messages, roughly in order of how the communication goes. Note that th
 **WorldObjectUpdate** (Unity => Asap)
 ```javascript
 {
-    "msgtype": "WorldObjectUpdate",
+    "msgType": "WorldObjectUpdate",
     "objects": [
         { 
             "objectId": "SomeWorldObjectName",
@@ -102,7 +102,7 @@ If it turns out that the overhead of writing data in cleartext is makes messages
 **AgentState** (Binary version)
 ```javascript
 {
-    "msgtype": "AgentState",
+    "msgType": "AgentState",
     "agentId": "SomeAgentID",
     "nBones": 99,
     "nFaceTargets": 24,
