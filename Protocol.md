@@ -80,6 +80,7 @@ Here some messages, roughly in order of how the communication goes. Note that th
 ```javascript
 {
     "msgType": "WorldObjectUpdate",
+    "nObjects": 4,
     "objects": [
         { 
             "objectId": "SomeWorldObjectName",
