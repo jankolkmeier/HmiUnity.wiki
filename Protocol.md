@@ -60,7 +60,8 @@ Here some messages, roughly in order of how the communication goes. Note that th
     "nBones": 99,
     "nFaceTargets": 24,
     "boneValues": [
-        [ 0, 0, 0, 0, 0, 0, 1 ],
+        { "t": [ 0, 0, 0, 0, 0, 0, 1 ] },
+        { "t": [ 0, 1, 3, 0, 0, 0, 1 ] },
         // ...
     ],
     "faceTargetValues": [
