@@ -107,8 +107,8 @@ If it turns out that the overhead of writing data in cleartext is makes messages
     "agentId": "SomeAgentID",
     "nBones": 99,
     "nFaceTargets": 24,
-    "bonesBinary":  "[base64 encoded sequence of float bytes]",
-    "faceTargetsBinary": "[base64 encoded sequence of float bytes]"
+    "binaryBoneValues":  "[base64 encoded sequence of float bytes]",
+    "binaryFaceTargetValues": "[base64 encoded sequence of float bytes]"
 }
 ```
 * Floats (single precision numbers) typically use up 4 bytes.
