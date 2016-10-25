@@ -59,11 +59,11 @@ Here some messages, roughly in order of how the communication goes. Note that th
     "agentId": "SomeAgentID",
     "nBones": 99,
     "nFaceTargets": 24,
-    "bones": [
+    "boneValues": [
         [ 0, 0, 0, 0, 0, 0, 1 ],
         // ...
     ],
-    "faceTargets": [
+    "faceTargetValues": [
         0.1,0,1.0, // ...
     ]
 }
