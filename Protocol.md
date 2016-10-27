@@ -99,7 +99,7 @@ Here some messages, roughly in order of how the communication goes. Note that th
 -------------------------------
 
 # Binary Messages in ```AgentState```
-If it turns out that the overhead of writing data in cleartext is makes messages to large to send or to expensive to parse, we might consider sending the arrays of bone position/rotation values and face targets as base64 encoded binary strings. I suggest to denote this by using ```bonesBinary``` and ```faceTargetsBinary``` fields instead of ```bones``` and ```faceTargets```.
+If it turns out that the overhead of writing data in cleartext is makes messages to large to send or to expensive to parse, we might consider sending the arrays of bone position/rotation values and face targets as base64 encoded binary strings. I suggest to denote this by using ```binaryBoneValues``` and ```binaryFaceTargetValues``` fields instead of ```boneValues``` and ```faceTargetValues```.
 
 **AgentState** (Binary version)
 ```javascript
