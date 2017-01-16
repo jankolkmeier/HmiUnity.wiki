@@ -1,4 +1,3 @@
-# HmiUnity
 This repository contains extensions to the Articulated Social Agents Platform to integration to Unity. That means controlling animation of face, lips and body motion of virtual characters in Unity from an instance of ASAP, i.e. a "Unity Embodiment". Technically, this just means sending specification of the to-be-animated character from Unity to ASAP, and then sending the animation (bone rotations, morph values) frame-by-frame to Unity. The protocol for this is documented [here](https://github.com/jankolkmeier/HmiUnity/wiki/Protocol).
 
 ## What's what & Dev Setup
