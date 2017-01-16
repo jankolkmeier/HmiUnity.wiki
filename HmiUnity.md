@@ -47,7 +47,7 @@ Other requirements (this should be everything even if installing on a blank mach
  6. Follow steps 6 & 7 above for the unity application.
 
 ##  What's working?
-Most BML messages that control Pose (gaze at, point at, etc.) and animations (beats, etc.) should just work, including all procedural/keyframe animations & poses that were previously available to Armandia, etc. Since a proper retargeting approach has been implemented following the method of [[ http://link.springer.com/chapter/10.1007/978-3-642-34710-8_13 | Feng et. al. (2012) ]], this works with any humanoid-ish armature imported in Unity.
+Most BML messages that control Pose (gaze at, point at, etc.) and animations (beats, etc.) should just work, including all procedural/keyframe animations & poses that were previously available to Armandia, etc. Since a proper retargeting approach has been implemented following the method of [Feng et. al. (2012)]( http://link.springer.com/chapter/10.1007/978-3-642-34710-8_13), this works with any humanoid-ish armature imported in Unity.
 
 Those agents that unity is able to configure for their Mecanim animation system work best, as the matching of bone-names between HAnim and a target skeleton is done using unity's internal method - but manual overrides are possible.
 
