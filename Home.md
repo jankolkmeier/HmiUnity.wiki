@@ -1,8 +1,8 @@
 # HmiUnity
-This repository contains extensions to the Articulated Social Agents Platform to integration to Unity. That means controlling animation of face, lips and body motion of virtual characters in Unity from an instance of ASAP, i.e. a "Unity Embodiment".
+This repository contains extensions to the Articulated Social Agents Platform to integration to Unity. That means controlling animation of face, lips and body motion of virtual characters in Unity from an instance of ASAP, i.e. a "Unity Embodiment". Technically, this just means sending specification of the to-be-animated character from Unity to ASAP, and then sending the animation (bone rotations, morph values) frame-by-frame to Unity. The protocol for this is documented [here](https://github.com/jankolkmeier/HmiUnity/wiki/Protocol).
 
 ## What's what & Dev Setup
-The integration of Unity and AsapRealizer is managed on Github (see [[https://github.com/jankolkmeier/HmiUnity | here ]]). The integration involved some changes to the [[https://github.com/ArticulatedSocialAgentsPlatform/| ASAP project ]] itself. These have been forked (see list below). To get everything working from source, we currently need to clone the following repositories into one folder:
+The integration of Unity and AsapRealizer is managed on Github (see [here](https://github.com/jankolkmeier/HmiUnity) ). The integration involved some changes to the [ASAP project](https://github.com/ArticulatedSocialAgentsPlatform) itself. These have been forked (see list below). To get everything working from source, we currently need to clone the following repositories into one folder:
 
   - [[https://github.com/jankolkmeier/HmiUnity  |  https://github.com/jankolkmeier/HmiUnity]]
     - After cloning, inside the HmiUnity folder, do 'git submodule update --init --recursive' to fetch the right version of UnityAsapIntegration
